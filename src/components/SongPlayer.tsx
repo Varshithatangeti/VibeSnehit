@@ -31,7 +31,7 @@ const decodeHTMLEntities = (text: string) => {
 
 interface SongPlayerProps {
   song: Song
-  onClose: () => void
+  onClose?: () => void
 }
 
 const SongPlayer: React.FC<SongPlayerProps> = ({ song, onClose }) => {
