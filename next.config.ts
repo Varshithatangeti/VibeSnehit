@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   images : {
     remotePatterns : [
-      {hostname : 'c.saavncdn.com'}
+      { protocol: 'https', hostname: '**' }
     ]
   }
 };
